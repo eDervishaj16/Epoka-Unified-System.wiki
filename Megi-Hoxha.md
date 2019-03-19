@@ -9,7 +9,7 @@ During this week the work done was as following:
 * It was decided on the name of the project **"Epoka Unified System"**
 
 * The work was partitioned between the members.<br>
-I am specifically responsible of the front end, creating the UI/UX (prototype), alongside Paolo Miraka.
+I am specifically responsible of the front end, creating the UI/UX (prototype) on mobile.
 
 * I have marked down ideas on the design of the software.
 ***
