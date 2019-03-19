@@ -1,4 +1,4 @@
-# **Week 1 (12/03/2019 - 19/03/2019)**
+## **Week 1 (12/03/2019 - 19/03/2019)**
 
 * Decided on the name of the project - **Epoka Unified System**
 * Opened a github account.
