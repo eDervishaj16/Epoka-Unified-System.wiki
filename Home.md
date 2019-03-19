@@ -1,4 +1,4 @@
-### **Week 1 (12.03.2019 - 19.03.2019)**
+# **Week 1 (12.03.2019 - 19.03.2019)**
 
 During this week the work done was as following:
 
@@ -12,3 +12,4 @@ During this week the work done was as following:
 I am specifically responsible of the front end, creating the UI/UX (prototype), alongside Paolo Miraka.
 
 * I have marked down ideas on the design of the software.
+***
