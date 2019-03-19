@@ -1,4 +1,4 @@
-**Week 1 (12.03.2019 - 19.03.2019)**
+### **Week 1 (12.03.2019 - 19.03.2019)**
 
 During this week the work done was as following:
 
@@ -9,6 +9,6 @@ During this week the work done was as following:
 * It was decided on the name of the project **"Epoka Unified System"**
 
 * The work was partitioned between the members.<br>
-I am specifically responsible of the front end, creating the UI/UX (prototype).
+I am specifically responsible of the front end, creating the UI/UX (prototype), alongside Paolo Miraka.
 
-
+* I have marked down ideas on the design of the software.
