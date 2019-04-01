@@ -11,3 +11,16 @@
 * I was given the task of designing the UI of the Desktop Web App.
 
 * The group members also decided on the technologies that will be used.
+
+***
+
+# Week 2 (19.03.2019 - 26.03.2019)
+
+* During this week I designed different mockups and prototypes for the UI using Adobe XD.
+
+* I took a crash course to get familiarized with the ReactJS technology.
+
+* I coordinated my work with Megi Hoxha to maintain design consistency across platforms.
+
+* Started to work on System Requirements. 
+
