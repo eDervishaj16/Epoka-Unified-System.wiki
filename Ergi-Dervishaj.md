@@ -19,3 +19,9 @@
 * Finished the design of "Calendar", "Timetables" for the student part (Web View)
 
 ***
+## **Week 3 (26/03/2019 - 02/04/2019)**
+
+During this week I:
+* Finished the Requirements Specifications. (First Draft)
+* * Only edited what the group members submitted.
+* Advanced on the design of the webpage. (UI & UX)
