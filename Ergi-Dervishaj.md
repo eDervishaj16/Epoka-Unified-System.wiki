@@ -23,5 +23,5 @@
 
 During this week I:
 * Finished the Requirements Specifications. (First Draft)
-* * Only edited what the group members submitted.
+  * Only edited what the group members submitted.
 * Advanced on the design of the webpage. (UI & UX)
