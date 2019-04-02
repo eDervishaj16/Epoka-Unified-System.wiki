@@ -31,9 +31,17 @@ During this week the work done was as following:
 
 * The requirements specification documentation was formulated, written and finally printed.<br>
 Each member was responsible of a specific part of the document.<br>
-I was responsible of the "Monitoring/Maintenance and Security" part.
+I was responsible of: <br>
+**Monitoring** - I stated the ways the monitoring of the software will be, which by far we decided to be "Application Performance Monitoring" and "Log Monitoring". <br>
+**Maintenance** - The ways we are going to maintain the software are stated.<br>
+**Operations** - The normal and special operations each level of user can do and his/her accessibilities. <br>
+**Network and Hardware Interfaces** - The hardware needed for the application to run.<br>
+**System Interfaces** - The database that is going to be used. The software is said to be integrated.   <br>
+**Protection** - The ways users' information is going to be protected.<br>
+**Authorization and Authentication** - It will be a Single-Factor Authentication by using user's e-mail and password only.<br>
+**Data Management** - The ranges of access of the users to the data will be different depending on their category.
 
 * We brainstormed new ideas on the design of the software for the remaining parts, namely "Notifications, My Profile and Settings".
 
-* Even though we used Adobe XD as the platform used for the design of the application, I did most of the sketches by hand too.
+* Even though we operated on Adobe XD for the design of the application, I drew most of the sketches by hand too and the rest is going to be finished today.
 ***
