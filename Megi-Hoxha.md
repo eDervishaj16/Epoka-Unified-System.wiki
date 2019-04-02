@@ -32,14 +32,14 @@ During this week the work done was as following:
 * The requirements specification documentation was formulated, written and finally printed.<br>
 Each member was responsible of a specific part of the document.<br>
 I was responsible of: <br>
-**Monitoring** - I stated the ways the monitoring of the software will be, which by far we decided to be "Application Performance Monitoring" and "Log Monitoring". <br>
-**Maintenance** - The ways we are going to maintain the software are stated.<br>
-**Operations** - The normal and special operations each level of user can do and his/her accessibilities. <br>
-**Network and Hardware Interfaces** - The hardware needed for the application to run.<br>
-**System Interfaces** - The database that is going to be used. The software is said to be integrated.   <br>
-**Protection** - The ways users' information is going to be protected.<br>
-**Authorization and Authentication** - It will be a Single-Factor Authentication by using user's e-mail and password only.<br>
-**Data Management** - The ranges of access of the users to the data will be different depending on their category.
+_**Monitoring**_ - I stated the ways the monitoring of the software will be, which by far we decided to be "Application Performance Monitoring" and "Log Monitoring". <br>
+_**Maintenance**_ - The ways we are going to maintain the software are stated.<br>
+_**Operations**_ - The normal and special operations each level of user can do and his/her accessibilities. <br>
+_**Network and Hardware Interfaces**_ - The hardware needed for the application to run.<br>
+_**System Interfaces**_ - The database that is going to be used. The software is said to be integrated.   <br>
+_**Protection**_ - The ways users' information is going to be protected.<br>
+_**Authorization and Authentication**_ - It will be a Single-Factor Authentication by using user's e-mail and password only.<br>
+_**Data Management**_ - The ranges of access of the users to the data will be different depending on their category.
 
 * We brainstormed new ideas on the design of the software for the remaining parts, namely "Notifications, My Profile and Settings".
 
