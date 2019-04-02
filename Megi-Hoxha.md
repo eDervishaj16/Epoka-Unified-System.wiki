@@ -24,3 +24,16 @@ During this week the work done was as following:
 
 * "The timetable, calendar and the courses" are finished
 ***
+
+##  **Week 3 (26.03.2019 - 02.04.2019)**
+
+During this week the work done was as following:
+
+* The requirements specification documentation was formulated, written and finally printed.<br>
+Each member was responsible of a specific part of the document.<br>
+I was responsible of the "Monitoring/Maintenance and Security" part.
+
+* We brainstormed new ideas on the design of the software for the remaining parts, namely "Notifications, My Profile and Settings".
+
+* Even though we used Adobe XD as the platform used for the design of the application, I did most of the sketches by hand too.
+***
