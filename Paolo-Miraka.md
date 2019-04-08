@@ -24,3 +24,9 @@
 
 * Started to work on System Requirements. 
 
+***
+
+# Week 3 (26.03.2019 - 02.04.2019)
+
+* Finished the Requirements Specifications (First Draft). 
+* Started to work on the front end prototype using ReactJS. 
