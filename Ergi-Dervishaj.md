@@ -25,3 +25,10 @@ During this week I:
 * Finished the Requirements Specifications. (First Draft)
   * Only edited what the group members submitted.
 * Advanced on the design of the webpage. (UI & UX)
+
+
+***
+## **Week 4 (02/03/2019 - 09/04/2019)**
+
+During this week I:
+* Finished with the UI/UX design for web view
