@@ -16,7 +16,7 @@ I am specifically responsible of the front end, creating the UI/UX (prototype) o
 
 ##  **Week 2 (19.03.2019 - 26.03.2019)**
 
-During this week the work done was as following:
+During this week my work done was as following:
 
 * I sketched the ideas that I marked down during the first week.
 
@@ -27,7 +27,7 @@ During this week the work done was as following:
 
 ##  **Week 3 (26.03.2019 - 02.04.2019)**
 
-During this week the work done was as following:
+During this week my work done was as following:
 
 * The requirements specification documentation was formulated, written and finally printed.<br>
 Each member was responsible of a specific part of the document.<br>
@@ -45,3 +45,10 @@ _**Data Management**_ - The ranges of access of the users to the data will be di
 
 * Even though we operated on Adobe XD for the design of the application, I drew most of the sketches by hand too and the rest is going to be finished today.
 ***
+
+##  **Week 4 (02.04.2019 - 09.04.2019)**
+
+During this week my work done was as following:
+
+* I finished the "Courses" and "Settings" section of the mobile UI.
+* I watched online tutorials about "Reactive".
