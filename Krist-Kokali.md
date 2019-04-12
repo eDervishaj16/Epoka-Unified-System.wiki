@@ -9,3 +9,20 @@
 # **Week 2 (19/03/2019 - 26/03/2019)**
 * Decided to change from an no sql database to a sql database based on the research, more specifically from mongodb to postgresql
 *Based to the UI of the application we have started to design the database
+
+***
+## **Week 3 (26/03/2019 - 02/04/2019)**
+
+
+* Finished the Requirements Specifications user scenarios and use cases (first draft)
+* Learned how to use express framework
+* Designed the first sketches of backend API we are going to use 
+
+
+
+***
+## **Week 4 (02/03/2019 - 09/04/2019)**
+
+* Watched tutorials on how to connect database and backend via Sequelize ORM
+* Designed first diagrams of the database
+
