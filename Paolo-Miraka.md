@@ -30,3 +30,11 @@
 
 * Finished the Requirements Specifications (First Draft). 
 * Started to work on the front end prototype using ReactJS. 
+
+***
+
+# Week 4 (02.04.2019 - 09.04.2019)
+
+* Working on the prototype of the front end web app proved to be more difficult than I anticipated.
+* Worked together with Megi Hoxha and Gerard Kraja to correct code.
+* Keeping a slow but steady pace due to time constraints.
