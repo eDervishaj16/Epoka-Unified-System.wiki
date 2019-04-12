@@ -19,3 +19,16 @@ In the second week most of the responsibilities of each member have been assigne
 -Watched several crash courses and development of small projects which utilize NodeJS, Express and a relational database. -Established with my back-end team mate ways of cooperating efficiently for the project and started to design models for the database and how the data will be stored based on the current UX design provided. -Experimenting with simple components that communicate through the web to serve the information needed to fill the views.
 
 ***
+
+# Week 3 (26/03/2019 - 02/04/2019)
+
+-Completed the first quarter of the first draft of the system requirements.
+
+***
+
+# Week 4 (02/03/2019 - 09/04/2019)
+
+-Experimenting with already built database models and queries to improve the system database model and implementation.
+-Started a small remote local server written in Node and tested out various features which will be used in the system.
+
+***
