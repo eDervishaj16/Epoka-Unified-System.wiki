@@ -52,3 +52,7 @@ During this week my work done was as following:
 
 * I finished the "Courses" and "Settings" section of the mobile UI.
 * I watched online tutorials about "React" and "Node.js".
+***
+
+##  **Week 5 (09.04.2019 - 16.04.2019)**
+_**OFF - Midterms WEEK**_
