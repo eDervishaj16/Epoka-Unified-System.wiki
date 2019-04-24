@@ -56,3 +56,12 @@ During this week my work done was as following:
 
 ##  **Week 5 (09.04.2019 - 16.04.2019)**
 _**OFF - Midterms WEEK**_
+***
+##  **Week 6 (16.04.2019 - 23.04.2019)**
+
+During this week my work done was as following:
+
+* I started working on the Use Case diagrams, specified the jobs of the actors.<br><br>
+* The platform I decided to use to draw the diagrams is lucidchart.<br><br>
+* I created a general idea on how to draw all the other types of diagrams, marking down notes.<br><br>
+* We decided as a group which diagrams each of us is going to work on, currently I am responsible of Use Case Diagrams and  Sequential Diagrams.
