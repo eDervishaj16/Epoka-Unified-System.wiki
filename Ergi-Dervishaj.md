@@ -32,3 +32,13 @@ During this week I:
 
 During this week I:
 * Finished with the UI/UX design for web view
+
+***
+## **Week 5 (09/04/2019 - 16/04/2019)**
+**OFF - Midterms WEEK**
+
+***
+## **Week 6 (16/04/2019 - 23/04/2019)**
+During this week I:
+* Started working on Activity Diagram
+* Started working on State Diagram  
