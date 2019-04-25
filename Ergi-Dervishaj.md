@@ -42,3 +42,4 @@ During this week I:
 During this week I:
 * Started working on Activity Diagram
 * Started working on State Diagram  
+* Began working on the front end using AngularJS
