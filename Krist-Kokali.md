@@ -27,3 +27,16 @@
 * Watched tutorials on how to connect database and backend via Sequelize ORM
 * Designed first diagrams of the database
 
+##  **Week 5 (09.04.2019 - 16.04.2019)**
+_**OFF - Midterms WEEK**_
+***
+##  **Week 6 (16.04.2019 - 23.04.2019)**
+
+
+* I started crating the first prototype of the database
+* Trying queries for testing
+
+***
+##  **Week 7 (23.04.2019 - 30.04.2019)**
+
+*I started designing API-s of the backend of the app is going to use 
