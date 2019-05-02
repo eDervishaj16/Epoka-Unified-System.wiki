@@ -65,3 +65,10 @@ During this week my work done was as following:
 * The platform I decided to use to draw the diagrams is lucidchart.<br><br>
 * I created a general idea on how to draw all the other types of diagrams, marking down notes.<br><br>
 * We decided as a group which diagrams each of us is going to work on, currently I am responsible of Use Case Diagrams and  Sequential Diagrams.
+***
+##  **Week 7 (23.04.2019 - 30.04.2019)**
+
+During this week my work done was as following:
+
+* I finished working on Use Case Diagrams.
+* Sequential Diagrams are partly drawn, will be finished next week.
