@@ -43,3 +43,9 @@ During this week I:
 * Started working on Activity Diagram
 * Started working on State Diagram  
 * Began working on the front end using AngularJS
+
+***
+## **Week 7 (23/04/2019 - 30/04/2019)**
+During this week I:
+* Finished working on the Activity Diagram
+* Started working on State Diagram
