@@ -72,3 +72,10 @@ During this week my work done was as following:
 
 * I finished working on Use Case Diagrams.
 * Sequential Diagrams are partly drawn, will be finished next week.
+***
+##  **Week 7 (30.04.2019 - 07.05.2019)**
+
+During this week my work done was as following:
+
+* I finished working on Sequence Diagrams.
+* Most of the second draft of Requirements Specification is written.
