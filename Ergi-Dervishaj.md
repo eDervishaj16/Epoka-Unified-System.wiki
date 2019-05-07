@@ -49,3 +49,10 @@ During this week I:
 During this week I:
 * Finished working on the Activity Diagram
 * Started working on State Diagram
+
+***
+## **Week 7 (30/04/2019 - 7/05/2019)**
+During this week I:
+* Finished State Diagram
+* Started working on the code implementation
+
