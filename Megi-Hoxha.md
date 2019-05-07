@@ -79,4 +79,3 @@ During this week my work done was as following:
 
 * I finished working on Sequence Diagrams.
 * Most of the second draft of Requirements Specification is written. The unfinished parts will be done during the following week.
-*
