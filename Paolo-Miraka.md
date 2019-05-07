@@ -38,3 +38,31 @@
 * Working on the prototype of the front end web app proved to be more difficult than I anticipated.
 * Worked together with Megi Hoxha and Gerard Kraja to correct code.
 * Keeping a slow but steady pace due to time constraints.
+
+# Week 5 (09.04.2019 - 16.04.2019)
+
+**OFF - Midterm week**
+
+
+# Week 6 (16.04.2019 - 23.04.2019)
+
+* Was assigned to work on Deployment and DFD diagrams.
+
+* Started to sketch the Deployment diagrams.
+
+# Week 7 (23.04.2019 - 30.04.2019)
+
+* Started to work on the second draft of Requirements Specification.
+
+* Deployment diagrams sketched using [draw.io](draw.io) 
+
+
+# Week 8 (30.04.2019 - 07.05.2019)
+
+* Working on DFD diagrams.
+
+* Second Requirements specification almost done.
+
+* Waiting to implement code.
+
+
