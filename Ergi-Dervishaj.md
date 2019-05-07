@@ -51,7 +51,7 @@ During this week I:
 * Started working on State Diagram
 
 ***
-## **Week 7 (30/04/2019 - 7/05/2019)**
+## **Week 8 (30/04/2019 - 7/05/2019)**
 During this week I:
 * Finished State Diagram
 * Started working on the code implementation
