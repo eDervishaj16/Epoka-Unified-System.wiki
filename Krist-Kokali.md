@@ -40,3 +40,10 @@ _**OFF - Midterms WEEK**_
 ##  **Week 7 (23.04.2019 - 30.04.2019)**
 
 *I started designing API-s of the backend of the app is going to use 
+
+##  **Week 8 (30.04.2019 - 07.05.2019)**
+
+* I finished working on ER Diagrams and DB schema.
+* Made some changes to the database 
+
+
