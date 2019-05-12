@@ -32,3 +32,22 @@ In the second week most of the responsibilities of each member have been assigne
 -Started a small remote local server written in Node and tested out various features which will be used in the system.
 
 ***
+
+# Week 5 (09/04/2019 - 16/04/2019)
+
+MIDTERMS WEEK
+
+***
+
+# Week 6 (16/04/2019 - 23/04/2019)
+
+-Plug and play work with various bootstrap models which will be used to present transmitted data before the
+front end is ready.
+
+***
+
+# Week 7 (23/04/2019 - 30/04/2019)
+
+-Testing different queries on the mock DB model.
+
+***
