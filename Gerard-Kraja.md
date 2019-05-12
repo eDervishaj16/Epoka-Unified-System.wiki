@@ -51,3 +51,10 @@ front end is ready.
 -Testing different queries on the mock DB model.
 
 ***
+
+# Week 8 (30/04/2019 - 7/05/2019)
+
+-Created object diagrams.
+-Created component diagram.
+
+***
