@@ -42,7 +42,7 @@ During this week I:
 During this week I:
 * Started working on Activity Diagram
 * Started working on State Diagram  
-* Began working on the front end using AngularJS
+* Began working on the front end using React
 
 ***
 ## **Week 7 (23/04/2019 - 30/04/2019)**
