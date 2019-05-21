@@ -46,4 +46,8 @@ _**OFF - Midterms WEEK**_
 * I finished working on ER Diagrams and DB schema.
 * Made some changes to the database 
 
+##  **Week 9 (07.05.2019 - 14.05.2019)**
+
+*Made changes to er diagrams and db schema 
+*Started working on the final draft
 
