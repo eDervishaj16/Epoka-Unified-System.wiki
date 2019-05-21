@@ -79,3 +79,14 @@ During this week my work done was as following:
 
 * I finished working on Sequence Diagrams.
 * Most of the second draft of Requirements Specification is written. The unfinished parts will be done during the following week.
+***
+##  **Week 9 (07.05.2019 - 14.05.2019)**
+
+During this week my work done was as following:
+* I finished the second draft of Requirements Specification.
+* I uploaded the second draft of Requirements Specification on Github, printed it and brought it back to class.
+***
+##  **Week 10 (14.05.2019 - 21.05.2019)**
+
+During this week my work done was as following:
+* After being consulted with the professor we were asked to increase the number of users in order to make the system work as a whole. Being said that, we all decided to add more users, namely: an admin, a registration office and EUS (the system).
