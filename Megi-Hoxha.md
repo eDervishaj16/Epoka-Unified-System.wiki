@@ -90,3 +90,9 @@ During this week my work done was as following:
 
 During this week my work done was as following:
 * After being consulted with the professor we were asked to increase the number of users in order to make the system work as a whole. Being said that, we all decided to add more users, namely: an admin, a registration office and EUS (the system).
+* We designed the diagrams form the beginning according to the new users on paper.
+***
+##  **Week 11 (21.05.2019 - 28.05.2019)**
+
+During this week my work done was as following:
+* We finished designing the diagrams (worked as a team). This time we designed them using draw.io and saved them in png and xml format.
