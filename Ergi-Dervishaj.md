@@ -56,3 +56,21 @@ During this week I:
 * Finished State Diagram
 * Started working on the code implementation
 
+***
+## **Week 9 (7/05/2019 - 14/05/2019)**
+During this week I:
+* Started redoing the diagrams
+* Added more users to the system
+
+***
+## **Week 10 (14/05/2019 - 21/05/2019)**
+During this week I:
+* Finished most of the diagrams on paper
+* Made the login, signup, register page
+
+
+***
+## **Week 11 (21/05/2019 - 28/05/2019)**
+During this week I:
+* Finished all diagrams
+* Started putting the diagrams on pdf and xml format
