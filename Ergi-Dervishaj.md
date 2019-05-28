@@ -73,4 +73,4 @@ During this week I:
 ## **Week 11 (21/05/2019 - 28/05/2019)**
 During this week I:
 * Finished all diagrams
-* Started putting the diagrams on pdf and xml format
+* Started putting the diagrams on png and xml format
