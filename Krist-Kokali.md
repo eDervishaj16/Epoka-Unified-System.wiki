@@ -51,3 +51,13 @@ _**OFF - Midterms WEEK**_
 *Made changes to er diagrams and db schema 
 *Started working on the final draft
 
+##  **Week 10 (14.05.2019 - 21.05.2019)**
+
+* Finished DFD and object diagrams.
+* Made progress with backend API-s 
+
+##  **Week 11 (21.05.2019 - 28.05.2019)**
+
+* Made final changes to draft 
+* Finished with backend API-s and deployed to cloud.
+
