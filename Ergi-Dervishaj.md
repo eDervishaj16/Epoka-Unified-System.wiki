@@ -74,3 +74,19 @@ During this week I:
 During this week I:
 * Finished all diagrams
 * Started putting the diagrams on png and xml format
+
+***
+## **Week 12 (28/05/2019 - 04/06/2019)**
+During this week I:
+* Designed all the diagrams (final draft) along with other group members
+* Finished notifications, course select page
+
+***
+## **Week 13 (04/06/2019 - 07/06/2019)**
+During this week I:
+* Finished drawing Activity, Sequence, Component Diagram on draw.io
+* Uploaded the finished diagrams
+* Uploaded the code 
+* Made Grantt Chard and Network Analysis Diagram
+
+
