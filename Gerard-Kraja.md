@@ -58,3 +58,33 @@ front end is ready.
 -Created component diagram.
 
 ***
+
+## Week 9 (7/05/2019 - 14/05/2019)
+
+-Started redoing the diagrams
+-Added more users to the system
+
+***
+
+# Week 10 (14/05/2019 - 21/05/2019)
+
+-Cooperated with the team to create a final draft of each diagram in paper.
+
+***
+
+# Week 11 (21/05/2019 - 28/05/2019)
+
+-Finished the ER diagram, DB schema and class diagram on PNG and XML format.
+-Designed the back end prototype.
+
+***
+
+# Week 12 (28/05/2019 - 04/06/2019)
+
+-Contributed in implementing back end APIs.
+
+***
+
+# Week 13 (04/06/2019 - 07/06/2019)
+
+-Finished the project by posting the remaining not uploaded changes to the repository.
