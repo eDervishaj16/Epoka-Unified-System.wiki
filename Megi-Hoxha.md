@@ -96,3 +96,17 @@ During this week my work done was as following:
 
 During this week my work done was as following:
 * We finished designing the diagrams (worked as a team). This time we designed them using draw.io and saved them in png and xml format.
+***
+##  **Week 12 (28.05.2019 - 04.06.2019)**
+
+During this week my work done was as following:
+* Finished drawing Use Case, State, Collaboration, Deployment diagrams using draw.io and attached them to Requirements Specification along the other diagrams designed by the other members.
+* Finished the user scenarios and the use cases of the final draft of the Requirements Specification.
+***
+##  **Week 13 (04.06.2019 - 07.06.2019)**
+
+During these days my work done was as following:
+* Finished writing the final draft of the Requirements Specification, including the functional requirements, non-functional requirements, domain requirements.
+* Finished all the scenarios, scenarios extended and use cases.
+* Printed the documentation.
+* Wrote my personal submission on the team members evaluation, printed it and bought it back to the class.
