@@ -108,5 +108,6 @@ During this week my work done was as following:
 During these days my work done was as following:
 * Finished writing the final draft of the Requirements Specification, including the functional requirements, non-functional requirements, domain requirements.
 * Finished all the scenarios, scenarios extended and use cases.
+* Made the built up the documentation, attached all the parts and organized it.
 * Printed the documentation.
 * Wrote my personal submission on the team members evaluation, printed it and bought it back to the class.
